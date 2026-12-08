@@ -1,0 +1,1934 @@
+[
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "stableId": "wc:b0a6f65b26838872:785",
+    "storeUrl": "https://amyscandy.com",
+    "storeKey": "amyscandy.com",
+    "productId": "785",
+    "slug": "dl-mini-fiesta-white-70ml",
+    "name": "DL Mini Fiesta White 70ml",
+    "productUrl": "https://amyscandy.com/product/dl-mini-fiesta-white-70ml/",
+    "sku": null,
+    "productType": "simple",
+    "currency": "RWF",
+    "currencyMinorUnit": 0,
+    "priceMinor": "1700",
+    "regularPriceMinor": "1700",
+    "salePriceMinor": null,
+    "price": "1700",
+    "regularPrice": "1700",
+    "salePrice": null,
+    "priceMin": "1700",
+    "priceMax": "1700",
+    "onSale": false,
+    "discountPercent": null,
+    "isInStock": true,
+    "isOnBackorder": false,
+    "isPurchasable": true,
+    "stockStatus": "instock",
+    "lowStockRemaining": null,
+    "categories": [
+      {
+        "id": "26",
+        "name": "Ice Creams",
+        "slug": "icecreams"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [],
+    "imageUrl": "https://amyscandy.com/wp-content/uploads/2024/07/Untitled-design-2.png",
+    "images": [
+      {
+        "url": "https://amyscandy.com/wp-content/uploads/2024/07/Untitled-design-2.png",
+        "alt": null
+      }
+    ],
+    "averageRating": null,
+    "reviewCount": 0,
+    "shortDescription": null,
+    "variationIds": [],
+    "variationCount": 0,
+    "variations": [],
+    "variationCoverage": "notApplicable",
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-08T13:48:55.200Z",
+    "sourceType": "storeApi",
+    "sourceUrl": "https://amyscandy.com/wp-json/wc/store/v1/products?per_page=10&page=1&orderby=id&order=asc&_fields=id%2Cname%2Cslug%2Cparent%2Ctype%2Cpermalink%2Csku%2Con_sale%2Cprices%2Caverage_rating%2Creview_count%2Cimages%2Ccategories%2Ctags%2Cbrands%2Cattributes%2Cvariations%2Cis_purchasable%2Cis_in_stock%2Cis_on_backorder%2Clow_stock_remaining%2Cstock_availability%2Cis_password_protected",
+    "observedAt": "2026-12-08T13:51:35.448Z",
+    "marketContext": "anonymous-default",
+    "fieldWarnings": [],
+    "runId": "iHS8B8D4gzJNNu3Cp"
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "stableId": "wc:0bc7635e5c3e8c82:786",
+    "storeUrl": "https://amyscandy.com",
+    "storeKey": "amyscandy.com",
+    "productId": "786",
+    "slug": "dl-mini-fiesta-caramel-with-nuts-70ml",
+    "name": "DL mini Fiesta caramel with nuts 70ml",
+    "productUrl": "https://amyscandy.com/product/dl-mini-fiesta-caramel-with-nuts-70ml/",
+    "sku": null,
+    "productType": "simple",
+    "currency": "RWF",
+    "currencyMinorUnit": 0,
+    "priceMinor": "1700",
+    "regularPriceMinor": "1700",
+    "salePriceMinor": null,
+    "price": "1700",
+    "regularPrice": "1700",
+    "salePrice": null,
+    "priceMin": "1700",
+    "priceMax": "1700",
+    "onSale": false,
+    "discountPercent": null,
+    "isInStock": true,
+    "isOnBackorder": false,
+    "isPurchasable": true,
+    "stockStatus": "instock",
+    "lowStockRemaining": null,
+    "categories": [
+      {
+        "id": "26",
+        "name": "Ice Creams",
+        "slug": "icecreams"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [],
+    "imageUrl": "https://amyscandy.com/wp-content/uploads/2024/07/Untitled-design-3.png",
+    "images": [
+      {
+        "url": "https://amyscandy.com/wp-content/uploads/2024/07/Untitled-design-3.png",
+        "alt": null
+      }
+    ],
+    "averageRating": null,
+    "reviewCount": 0,
+    "shortDescription": null,
+    "variationIds": [],
+    "variationCount": 0,
+    "variations": [],
+    "variationCoverage": "notApplicable",
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-08T13:48:55.200Z",
+    "sourceType": "storeApi",
+    "sourceUrl": "https://amyscandy.com/wp-json/wc/store/v1/products?per_page=10&page=1&orderby=id&order=asc&_fields=id%2Cname%2Cslug%2Cparent%2Ctype%2Cpermalink%2Csku%2Con_sale%2Cprices%2Caverage_rating%2Creview_count%2Cimages%2Ccategories%2Ctags%2Cbrands%2Cattributes%2Cvariations%2Cis_purchasable%2Cis_in_stock%2Cis_on_backorder%2Clow_stock_remaining%2Cstock_availability%2Cis_password_protected",
+    "observedAt": "2026-12-08T13:51:35.448Z",
+    "marketContext": "anonymous-default",
+    "fieldWarnings": [],
+    "runId": "iHS8B8D4gzJNNu3Cp"
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "stableId": "wc:696bf06d516a59f0:787",
+    "storeUrl": "https://amyscandy.com",
+    "storeKey": "amyscandy.com",
+    "productId": "787",
+    "slug": "dl-mini-fiesta-classic-70ml",
+    "name": "DL Mini Fiesta Classic 70ml",
+    "productUrl": "https://amyscandy.com/product/dl-mini-fiesta-classic-70ml/",
+    "sku": null,
+    "productType": "simple",
+    "currency": "RWF",
+    "currencyMinorUnit": 0,
+    "priceMinor": "1700",
+    "regularPriceMinor": "1700",
+    "salePriceMinor": null,
+    "price": "1700",
+    "regularPrice": "1700",
+    "salePrice": null,
+    "priceMin": "1700",
+    "priceMax": "1700",
+    "onSale": false,
+    "discountPercent": null,
+    "isInStock": true,
+    "isOnBackorder": false,
+    "isPurchasable": true,
+    "stockStatus": "instock",
+    "lowStockRemaining": null,
+    "categories": [
+      {
+        "id": "26",
+        "name": "Ice Creams",
+        "slug": "icecreams"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [],
+    "imageUrl": "https://amyscandy.com/wp-content/uploads/2024/07/Untitled-design-4-3.png",
+    "images": [
+      {
+        "url": "https://amyscandy.com/wp-content/uploads/2024/07/Untitled-design-4-3.png",
+        "alt": null
+      }
+    ],
+    "averageRating": null,
+    "reviewCount": 0,
+    "shortDescription": null,
+    "variationIds": [],
+    "variationCount": 0,
+    "variations": [],
+    "variationCoverage": "notApplicable",
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-08T13:48:55.200Z",
+    "sourceType": "storeApi",
+    "sourceUrl": "https://amyscandy.com/wp-json/wc/store/v1/products?per_page=10&page=1&orderby=id&order=asc&_fields=id%2Cname%2Cslug%2Cparent%2Ctype%2Cpermalink%2Csku%2Con_sale%2Cprices%2Caverage_rating%2Creview_count%2Cimages%2Ccategories%2Ctags%2Cbrands%2Cattributes%2Cvariations%2Cis_purchasable%2Cis_in_stock%2Cis_on_backorder%2Clow_stock_remaining%2Cstock_availability%2Cis_password_protected",
+    "observedAt": "2026-12-08T13:51:35.448Z",
+    "marketContext": "anonymous-default",
+    "fieldWarnings": [],
+    "runId": "iHS8B8D4gzJNNu3Cp"
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "stableId": "wc:5198f41145c94336:788",
+    "storeUrl": "https://amyscandy.com",
+    "storeKey": "amyscandy.com",
+    "productId": "788",
+    "slug": "dl-jumbo-chocolate-ripple",
+    "name": "DL Jumbo chocolate Ripple",
+    "productUrl": "https://amyscandy.com/product/dl-jumbo-chocolate-ripple/",
+    "sku": null,
+    "productType": "simple",
+    "currency": "RWF",
+    "currencyMinorUnit": 0,
+    "priceMinor": "2100",
+    "regularPriceMinor": "2100",
+    "salePriceMinor": null,
+    "price": "2100",
+    "regularPrice": "2100",
+    "salePrice": null,
+    "priceMin": "2100",
+    "priceMax": "2100",
+    "onSale": false,
+    "discountPercent": null,
+    "isInStock": true,
+    "isOnBackorder": false,
+    "isPurchasable": true,
+    "stockStatus": "instock",
+    "lowStockRemaining": null,
+    "categories": [
+      {
+        "id": "26",
+        "name": "Ice Creams",
+        "slug": "icecreams"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [],
+    "imageUrl": "https://amyscandy.com/wp-content/uploads/2024/07/1.png",
+    "images": [
+      {
+        "url": "https://amyscandy.com/wp-content/uploads/2024/07/1.png",
+        "alt": null
+      }
+    ],
+    "averageRating": null,
+    "reviewCount": 0,
+    "shortDescription": null,
+    "variationIds": [],
+    "variationCount": 0,
+    "variations": [],
+    "variationCoverage": "notApplicable",
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-08T13:48:55.200Z",
+    "sourceType": "storeApi",
+    "sourceUrl": "https://amyscandy.com/wp-json/wc/store/v1/products?per_page=10&page=1&orderby=id&order=asc&_fields=id%2Cname%2Cslug%2Cparent%2Ctype%2Cpermalink%2Csku%2Con_sale%2Cprices%2Caverage_rating%2Creview_count%2Cimages%2Ccategories%2Ctags%2Cbrands%2Cattributes%2Cvariations%2Cis_purchasable%2Cis_in_stock%2Cis_on_backorder%2Clow_stock_remaining%2Cstock_availability%2Cis_password_protected",
+    "observedAt": "2026-12-08T13:51:35.448Z",
+    "marketContext": "anonymous-default",
+    "fieldWarnings": [],
+    "runId": "iHS8B8D4gzJNNu3Cp"
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "stableId": "wc:c480cdac9f4b12cd:789",
+    "storeUrl": "https://amyscandy.com",
+    "storeKey": "amyscandy.com",
+    "productId": "789",
+    "slug": "dl-jumbo-strawberry-ripple",
+    "name": "DL Jumbo strawberry Ripple",
+    "productUrl": "https://amyscandy.com/product/dl-jumbo-strawberry-ripple/",
+    "sku": null,
+    "productType": "simple",
+    "currency": "RWF",
+    "currencyMinorUnit": 0,
+    "priceMinor": "2100",
+    "regularPriceMinor": "2100",
+    "salePriceMinor": null,
+    "price": "2100",
+    "regularPrice": "2100",
+    "salePrice": null,
+    "priceMin": "2100",
+    "priceMax": "2100",
+    "onSale": false,
+    "discountPercent": null,
+    "isInStock": true,
+    "isOnBackorder": false,
+    "isPurchasable": true,
+    "stockStatus": "instock",
+    "lowStockRemaining": null,
+    "categories": [
+      {
+        "id": "26",
+        "name": "Ice Creams",
+        "slug": "icecreams"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [],
+    "imageUrl": "https://amyscandy.com/wp-content/uploads/2024/07/2.png",
+    "images": [
+      {
+        "url": "https://amyscandy.com/wp-content/uploads/2024/07/2.png",
+        "alt": null
+      }
+    ],
+    "averageRating": null,
+    "reviewCount": 0,
+    "shortDescription": null,
+    "variationIds": [],
+    "variationCount": 0,
+    "variations": [],
+    "variationCoverage": "notApplicable",
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-08T13:48:55.200Z",
+    "sourceType": "storeApi",
+    "sourceUrl": "https://amyscandy.com/wp-json/wc/store/v1/products?per_page=10&page=1&orderby=id&order=asc&_fields=id%2Cname%2Cslug%2Cparent%2Ctype%2Cpermalink%2Csku%2Con_sale%2Cprices%2Caverage_rating%2Creview_count%2Cimages%2Ccategories%2Ctags%2Cbrands%2Cattributes%2Cvariations%2Cis_purchasable%2Cis_in_stock%2Cis_on_backorder%2Clow_stock_remaining%2Cstock_availability%2Cis_password_protected",
+    "observedAt": "2026-12-08T13:51:35.448Z",
+    "marketContext": "anonymous-default",
+    "fieldWarnings": [],
+    "runId": "iHS8B8D4gzJNNu3Cp"
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "stableId": "wc:32e668cfa7bcc85a:790",
+    "storeUrl": "https://amyscandy.com",
+    "storeKey": "amyscandy.com",
+    "productId": "790",
+    "slug": "dl-jumbo-blueberry-swirl",
+    "name": "DL Jumbo Blueberry Swirl",
+    "productUrl": "https://amyscandy.com/product/dl-jumbo-blueberry-swirl/",
+    "sku": null,
+    "productType": "simple",
+    "currency": "RWF",
+    "currencyMinorUnit": 0,
+    "priceMinor": "2100",
+    "regularPriceMinor": "2100",
+    "salePriceMinor": null,
+    "price": "2100",
+    "regularPrice": "2100",
+    "salePrice": null,
+    "priceMin": "2100",
+    "priceMax": "2100",
+    "onSale": false,
+    "discountPercent": null,
+    "isInStock": true,
+    "isOnBackorder": false,
+    "isPurchasable": true,
+    "stockStatus": "instock",
+    "lowStockRemaining": null,
+    "categories": [
+      {
+        "id": "26",
+        "name": "Ice Creams",
+        "slug": "icecreams"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [],
+    "imageUrl": "https://amyscandy.com/wp-content/uploads/2024/07/3.png",
+    "images": [
+      {
+        "url": "https://amyscandy.com/wp-content/uploads/2024/07/3.png",
+        "alt": null
+      }
+    ],
+    "averageRating": null,
+    "reviewCount": 0,
+    "shortDescription": null,
+    "variationIds": [],
+    "variationCount": 0,
+    "variations": [],
+    "variationCoverage": "notApplicable",
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-08T13:48:55.200Z",
+    "sourceType": "storeApi",
+    "sourceUrl": "https://amyscandy.com/wp-json/wc/store/v1/products?per_page=10&page=1&orderby=id&order=asc&_fields=id%2Cname%2Cslug%2Cparent%2Ctype%2Cpermalink%2Csku%2Con_sale%2Cprices%2Caverage_rating%2Creview_count%2Cimages%2Ccategories%2Ctags%2Cbrands%2Cattributes%2Cvariations%2Cis_purchasable%2Cis_in_stock%2Cis_on_backorder%2Clow_stock_remaining%2Cstock_availability%2Cis_password_protected",
+    "observedAt": "2026-12-08T13:51:35.448Z",
+    "marketContext": "anonymous-default",
+    "fieldWarnings": [],
+    "runId": "iHS8B8D4gzJNNu3Cp"
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "stableId": "wc:cc7757bfcab4a591:791",
+    "storeUrl": "https://amyscandy.com",
+    "storeKey": "amyscandy.com",
+    "productId": "791",
+    "slug": "dl-maximo-biscotti",
+    "name": "DL Maximo Biscotti",
+    "productUrl": "https://amyscandy.com/product/dl-maximo-biscotti/",
+    "sku": null,
+    "productType": "simple",
+    "currency": "RWF",
+    "currencyMinorUnit": 0,
+    "priceMinor": "2100",
+    "regularPriceMinor": "2100",
+    "salePriceMinor": null,
+    "price": "2100",
+    "regularPrice": "2100",
+    "salePrice": null,
+    "priceMin": "2100",
+    "priceMax": "2100",
+    "onSale": false,
+    "discountPercent": null,
+    "isInStock": false,
+    "isOnBackorder": false,
+    "isPurchasable": true,
+    "stockStatus": "outofstock",
+    "lowStockRemaining": null,
+    "categories": [
+      {
+        "id": "26",
+        "name": "Ice Creams",
+        "slug": "icecreams"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [],
+    "imageUrl": "https://amyscandy.com/wp-content/uploads/2024/07/1-1.png",
+    "images": [
+      {
+        "url": "https://amyscandy.com/wp-content/uploads/2024/07/1-1.png",
+        "alt": null
+      }
+    ],
+    "averageRating": null,
+    "reviewCount": 0,
+    "shortDescription": null,
+    "variationIds": [],
+    "variationCount": 0,
+    "variations": [],
+    "variationCoverage": "notApplicable",
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-08T13:48:55.200Z",
+    "sourceType": "storeApi",
+    "sourceUrl": "https://amyscandy.com/wp-json/wc/store/v1/products?per_page=10&page=1&orderby=id&order=asc&_fields=id%2Cname%2Cslug%2Cparent%2Ctype%2Cpermalink%2Csku%2Con_sale%2Cprices%2Caverage_rating%2Creview_count%2Cimages%2Ccategories%2Ctags%2Cbrands%2Cattributes%2Cvariations%2Cis_purchasable%2Cis_in_stock%2Cis_on_backorder%2Clow_stock_remaining%2Cstock_availability%2Cis_password_protected",
+    "observedAt": "2026-12-08T13:51:35.448Z",
+    "marketContext": "anonymous-default",
+    "fieldWarnings": [],
+    "runId": "iHS8B8D4gzJNNu3Cp"
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "stableId": "wc:225fb86441833fc3:792",
+    "storeUrl": "https://amyscandy.com",
+    "storeKey": "amyscandy.com",
+    "productId": "792",
+    "slug": "dl-maximo-caramel-with-nuts",
+    "name": "DL Maximo Caramel with Nuts",
+    "productUrl": "https://amyscandy.com/product/dl-maximo-caramel-with-nuts/",
+    "sku": null,
+    "productType": "simple",
+    "currency": "RWF",
+    "currencyMinorUnit": 0,
+    "priceMinor": "2100",
+    "regularPriceMinor": "2100",
+    "salePriceMinor": null,
+    "price": "2100",
+    "regularPrice": "2100",
+    "salePrice": null,
+    "priceMin": "2100",
+    "priceMax": "2100",
+    "onSale": false,
+    "discountPercent": null,
+    "isInStock": false,
+    "isOnBackorder": false,
+    "isPurchasable": true,
+    "stockStatus": "outofstock",
+    "lowStockRemaining": null,
+    "categories": [
+      {
+        "id": "26",
+        "name": "Ice Creams",
+        "slug": "icecreams"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [],
+    "imageUrl": "https://amyscandy.com/wp-content/uploads/2024/07/2-1.png",
+    "images": [
+      {
+        "url": "https://amyscandy.com/wp-content/uploads/2024/07/2-1.png",
+        "alt": null
+      }
+    ],
+    "averageRating": null,
+    "reviewCount": 0,
+    "shortDescription": null,
+    "variationIds": [],
+    "variationCount": 0,
+    "variations": [],
+    "variationCoverage": "notApplicable",
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-08T13:48:55.200Z",
+    "sourceType": "storeApi",
+    "sourceUrl": "https://amyscandy.com/wp-json/wc/store/v1/products?per_page=10&page=1&orderby=id&order=asc&_fields=id%2Cname%2Cslug%2Cparent%2Ctype%2Cpermalink%2Csku%2Con_sale%2Cprices%2Caverage_rating%2Creview_count%2Cimages%2Ccategories%2Ctags%2Cbrands%2Cattributes%2Cvariations%2Cis_purchasable%2Cis_in_stock%2Cis_on_backorder%2Clow_stock_remaining%2Cstock_availability%2Cis_password_protected",
+    "observedAt": "2026-12-08T13:51:35.448Z",
+    "marketContext": "anonymous-default",
+    "fieldWarnings": [],
+    "runId": "iHS8B8D4gzJNNu3Cp"
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "stableId": "wc:3505b584a8197624:793",
+    "storeUrl": "https://amyscandy.com",
+    "storeKey": "amyscandy.com",
+    "productId": "793",
+    "slug": "dl-maximo-vanilla-choco-flakes",
+    "name": "DL Maximo Vanilla choco flakes",
+    "productUrl": "https://amyscandy.com/product/dl-maximo-vanilla-choco-flakes/",
+    "sku": null,
+    "productType": "simple",
+    "currency": "RWF",
+    "currencyMinorUnit": 0,
+    "priceMinor": "2100",
+    "regularPriceMinor": "2100",
+    "salePriceMinor": null,
+    "price": "2100",
+    "regularPrice": "2100",
+    "salePrice": null,
+    "priceMin": "2100",
+    "priceMax": "2100",
+    "onSale": false,
+    "discountPercent": null,
+    "isInStock": true,
+    "isOnBackorder": false,
+    "isPurchasable": true,
+    "stockStatus": "instock",
+    "lowStockRemaining": null,
+    "categories": [
+      {
+        "id": "26",
+        "name": "Ice Creams",
+        "slug": "icecreams"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [],
+    "imageUrl": "https://amyscandy.com/wp-content/uploads/2024/07/3-1.png",
+    "images": [
+      {
+        "url": "https://amyscandy.com/wp-content/uploads/2024/07/3-1.png",
+        "alt": null
+      }
+    ],
+    "averageRating": null,
+    "reviewCount": 0,
+    "shortDescription": null,
+    "variationIds": [],
+    "variationCount": 0,
+    "variations": [],
+    "variationCoverage": "notApplicable",
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-08T13:48:55.200Z",
+    "sourceType": "storeApi",
+    "sourceUrl": "https://amyscandy.com/wp-json/wc/store/v1/products?per_page=10&page=1&orderby=id&order=asc&_fields=id%2Cname%2Cslug%2Cparent%2Ctype%2Cpermalink%2Csku%2Con_sale%2Cprices%2Caverage_rating%2Creview_count%2Cimages%2Ccategories%2Ctags%2Cbrands%2Cattributes%2Cvariations%2Cis_purchasable%2Cis_in_stock%2Cis_on_backorder%2Clow_stock_remaining%2Cstock_availability%2Cis_password_protected",
+    "observedAt": "2026-12-08T13:51:35.448Z",
+    "marketContext": "anonymous-default",
+    "fieldWarnings": [],
+    "runId": "iHS8B8D4gzJNNu3Cp"
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "stableId": "wc:2e0576b5a03675df:794",
+    "storeUrl": "https://amyscandy.com",
+    "storeKey": "amyscandy.com",
+    "productId": "794",
+    "slug": "dl-choconut",
+    "name": "DLL Choconut",
+    "productUrl": "https://amyscandy.com/product/dl-choconut/",
+    "sku": null,
+    "productType": "simple",
+    "currency": "RWF",
+    "currencyMinorUnit": 0,
+    "priceMinor": "1700",
+    "regularPriceMinor": "1700",
+    "salePriceMinor": null,
+    "price": "1700",
+    "regularPrice": "1700",
+    "salePrice": null,
+    "priceMin": "1700",
+    "priceMax": "1700",
+    "onSale": false,
+    "discountPercent": null,
+    "isInStock": true,
+    "isOnBackorder": false,
+    "isPurchasable": true,
+    "stockStatus": "instock",
+    "lowStockRemaining": null,
+    "categories": [
+      {
+        "id": "26",
+        "name": "Ice Creams",
+        "slug": "icecreams"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [],
+    "imageUrl": "https://amyscandy.com/wp-content/uploads/2024/07/Untitled-design-5.png",
+    "images": [
+      {
+        "url": "https://amyscandy.com/wp-content/uploads/2024/07/Untitled-design-5.png",
+        "alt": null
+      }
+    ],
+    "averageRating": null,
+    "reviewCount": 0,
+    "shortDescription": null,
+    "variationIds": [],
+    "variationCount": 0,
+    "variations": [],
+    "variationCoverage": "notApplicable",
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-08T13:48:55.200Z",
+    "sourceType": "storeApi",
+    "sourceUrl": "https://amyscandy.com/wp-json/wc/store/v1/products?per_page=10&page=1&orderby=id&order=asc&_fields=id%2Cname%2Cslug%2Cparent%2Ctype%2Cpermalink%2Csku%2Con_sale%2Cprices%2Caverage_rating%2Creview_count%2Cimages%2Ccategories%2Ctags%2Cbrands%2Cattributes%2Cvariations%2Cis_purchasable%2Cis_in_stock%2Cis_on_backorder%2Clow_stock_remaining%2Cstock_availability%2Cis_password_protected",
+    "observedAt": "2026-12-08T13:51:35.448Z",
+    "marketContext": "anonymous-default",
+    "fieldWarnings": [],
+    "runId": "iHS8B8D4gzJNNu3Cp"
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "stableId": "wc:4fd72c2ca29666c6:943",
+    "storeUrl": "https://nalgene.com",
+    "storeKey": "nalgene.com",
+    "productId": "943",
+    "slug": "ultralite-16oz-narrow-mouth-nalgene",
+    "name": "16oz Narrow Mouth Ultralite Bottle",
+    "productUrl": "https://nalgene.com/product/ultralite-16oz-narrow-mouth-nalgene/",
+    "sku": "2079-0016",
+    "productType": "simple",
+    "currency": "USD",
+    "currencyMinorUnit": 2,
+    "priceMinor": "550",
+    "regularPriceMinor": "550",
+    "salePriceMinor": null,
+    "price": "5.50",
+    "regularPrice": "5.50",
+    "salePrice": null,
+    "priceMin": "5.50",
+    "priceMax": "5.50",
+    "onSale": false,
+    "discountPercent": null,
+    "isInStock": true,
+    "isOnBackorder": false,
+    "isPurchasable": true,
+    "stockStatus": "instock",
+    "lowStockRemaining": null,
+    "categories": [
+      {
+        "id": "25",
+        "name": "Water Bottles",
+        "slug": "bottles"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [
+      {
+        "name": "Bottle Color",
+        "taxonomy": "pa_color",
+        "usedForVariations": true,
+        "values": [
+          "White"
+        ]
+      },
+      {
+        "name": "Bottle Volume",
+        "taxonomy": "pa_size",
+        "usedForVariations": false,
+        "values": [
+          "16oz"
+        ]
+      },
+      {
+        "name": "Lid Type",
+        "taxonomy": "pa_lid_type",
+        "usedForVariations": false,
+        "values": [
+          "Narrow Mouth"
+        ]
+      },
+      {
+        "name": "Diameter",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "3 inches (76mm)"
+        ]
+      },
+      {
+        "name": "Cap Diameter",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "1.5 inches (38mm)"
+        ]
+      },
+      {
+        "name": "Weight",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "2.25 oz (63.75g)"
+        ]
+      },
+      {
+        "name": "Height",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "7 in (17.75cm)"
+        ]
+      },
+      {
+        "name": "Filter Color",
+        "taxonomy": "pa_filter-color",
+        "usedForVariations": false,
+        "values": [
+          "White"
+        ]
+      }
+    ],
+    "imageUrl": "https://nalgene.com/wp-content/uploads/2020/04/16oz-NM-HDPE-Front-No-USA.jpg",
+    "images": [
+      {
+        "url": "https://nalgene.com/wp-content/uploads/2020/04/16oz-NM-HDPE-Front-No-USA.jpg",
+        "alt": "The 16oz Narrow Mouth Ultralite White bottle features opaque white HPDE with a blue screw-on cap and attached loop, shown on a white background."
+      },
+      {
+        "url": "https://nalgene.com/wp-content/uploads/2020/04/16oz-NM-HDPE-Back.jpg",
+        "alt": "16oz Narrow Mouth Ultralite White: white HDPE bottle with a blue screw cap, features measurement markings in milliliters and ounces."
+      },
+      {
+        "url": "https://nalgene.com/wp-content/uploads/2020/04/16oz-NM-HDPE-Lid.jpg",
+        "alt": "A close-up of the 16oz Narrow Mouth Ultralite White bottle shows its white body, blue screw-on cap, and flexible carrying loop."
+      }
+    ],
+    "averageRating": 5,
+    "reviewCount": 2,
+    "shortDescription": null,
+    "variationIds": [],
+    "variationCount": 0,
+    "variations": [],
+    "variationCoverage": "notApplicable",
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-08T13:48:55.200Z",
+    "sourceType": "storeApi",
+    "sourceUrl": "https://nalgene.com/wp-json/wc/store/v1/products?per_page=10&page=1&orderby=id&order=asc&_fields=id%2Cname%2Cslug%2Cparent%2Ctype%2Cpermalink%2Csku%2Con_sale%2Cprices%2Caverage_rating%2Creview_count%2Cimages%2Ccategories%2Ctags%2Cbrands%2Cattributes%2Cvariations%2Cis_purchasable%2Cis_in_stock%2Cis_on_backorder%2Clow_stock_remaining%2Cstock_availability%2Cis_password_protected",
+    "observedAt": "2026-12-08T13:51:35.448Z",
+    "marketContext": "anonymous-default",
+    "fieldWarnings": [],
+    "runId": "iHS8B8D4gzJNNu3Cp"
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "stableId": "wc:1df3ca60de05d7e6:945",
+    "storeUrl": "https://nalgene.com",
+    "storeKey": "nalgene.com",
+    "productId": "945",
+    "slug": "ultralite-32oz-narrow-mouth-nalgene",
+    "name": "32oz Narrow Mouth Ultralite Bottle",
+    "productUrl": "https://nalgene.com/product/ultralite-32oz-narrow-mouth-nalgene/",
+    "sku": "2079-0032",
+    "productType": "simple",
+    "currency": "USD",
+    "currencyMinorUnit": 2,
+    "priceMinor": "1199",
+    "regularPriceMinor": "1199",
+    "salePriceMinor": null,
+    "price": "11.99",
+    "regularPrice": "11.99",
+    "salePrice": null,
+    "priceMin": "11.99",
+    "priceMax": "11.99",
+    "onSale": false,
+    "discountPercent": null,
+    "isInStock": false,
+    "isOnBackorder": false,
+    "isPurchasable": true,
+    "stockStatus": "outofstock",
+    "lowStockRemaining": null,
+    "categories": [
+      {
+        "id": "25",
+        "name": "Water Bottles",
+        "slug": "bottles"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [
+      {
+        "name": "Bottle Color",
+        "taxonomy": "pa_color",
+        "usedForVariations": true,
+        "values": [
+          "White"
+        ]
+      },
+      {
+        "name": "Bottle Volume",
+        "taxonomy": "pa_size",
+        "usedForVariations": false,
+        "values": [
+          "32oz"
+        ]
+      },
+      {
+        "name": "Lid Type",
+        "taxonomy": "pa_lid_type",
+        "usedForVariations": false,
+        "values": [
+          "Narrow Mouth"
+        ]
+      },
+      {
+        "name": "Diameter",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "3.5 inches (89mm)"
+        ]
+      },
+      {
+        "name": "Cap Diameter",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "1.5 inches (38mm)"
+        ]
+      },
+      {
+        "name": "Weight",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "3.625 oz (102.75g)"
+        ]
+      },
+      {
+        "name": "Height",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "9.25 in (23.5cm)"
+        ]
+      },
+      {
+        "name": "Filter Color",
+        "taxonomy": "pa_filter-color",
+        "usedForVariations": false,
+        "values": [
+          "White"
+        ]
+      }
+    ],
+    "imageUrl": "https://nalgene.com/wp-content/uploads/2020/04/32oz-NM-HDPE-Front-No-USA.jpg",
+    "images": [
+      {
+        "url": "https://nalgene.com/wp-content/uploads/2020/04/32oz-NM-HDPE-Front-No-USA.jpg",
+        "alt": "A 32oz Narrow Mouth Ultralite White bottle with a blue screw cap and attached loop, shown on a white background."
+      },
+      {
+        "url": "https://nalgene.com/wp-content/uploads/2020/04/32oz-NM-HDPE-Back.jpg",
+        "alt": "32oz Narrow Mouth Ultralite White: White plastic water bottle with a blue cap and measurement markings in milliliters and ounces."
+      },
+      {
+        "url": "https://nalgene.com/wp-content/uploads/2020/04/32oz-NM-HDPE-Lid.jpg",
+        "alt": "32oz Narrow Mouth Ultralite White bottle with blue screw-on cap and carrying loop, shown on a white background."
+      }
+    ],
+    "averageRating": 5,
+    "reviewCount": 3,
+    "shortDescription": null,
+    "variationIds": [],
+    "variationCount": 0,
+    "variations": [],
+    "variationCoverage": "notApplicable",
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-08T13:48:55.200Z",
+    "sourceType": "storeApi",
+    "sourceUrl": "https://nalgene.com/wp-json/wc/store/v1/products?per_page=10&page=1&orderby=id&order=asc&_fields=id%2Cname%2Cslug%2Cparent%2Ctype%2Cpermalink%2Csku%2Con_sale%2Cprices%2Caverage_rating%2Creview_count%2Cimages%2Ccategories%2Ctags%2Cbrands%2Cattributes%2Cvariations%2Cis_purchasable%2Cis_in_stock%2Cis_on_backorder%2Clow_stock_remaining%2Cstock_availability%2Cis_password_protected",
+    "observedAt": "2026-12-08T13:51:35.448Z",
+    "marketContext": "anonymous-default",
+    "fieldWarnings": [],
+    "runId": "iHS8B8D4gzJNNu3Cp"
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "stableId": "wc:1200c7cbde0c9098:947",
+    "storeUrl": "https://nalgene.com",
+    "storeKey": "nalgene.com",
+    "productId": "947",
+    "slug": "16oz-wide-mouth-ultralite",
+    "name": "16oz Wide Mouth Ultralite Bottle",
+    "productUrl": "https://nalgene.com/product/16oz-wide-mouth-ultralite/",
+    "sku": "2179-0016",
+    "productType": "simple",
+    "currency": "USD",
+    "currencyMinorUnit": 2,
+    "priceMinor": "550",
+    "regularPriceMinor": "550",
+    "salePriceMinor": null,
+    "price": "5.50",
+    "regularPrice": "5.50",
+    "salePrice": null,
+    "priceMin": "5.50",
+    "priceMax": "5.50",
+    "onSale": false,
+    "discountPercent": null,
+    "isInStock": false,
+    "isOnBackorder": false,
+    "isPurchasable": true,
+    "stockStatus": "outofstock",
+    "lowStockRemaining": null,
+    "categories": [
+      {
+        "id": "25",
+        "name": "Water Bottles",
+        "slug": "bottles"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [
+      {
+        "name": "Bottle Color",
+        "taxonomy": "pa_color",
+        "usedForVariations": true,
+        "values": [
+          "White"
+        ]
+      },
+      {
+        "name": "Bottle Volume",
+        "taxonomy": "pa_size",
+        "usedForVariations": false,
+        "values": [
+          "16oz"
+        ]
+      },
+      {
+        "name": "Lid Type",
+        "taxonomy": "pa_lid_type",
+        "usedForVariations": false,
+        "values": [
+          "Wide Mouth"
+        ]
+      },
+      {
+        "name": "Diameter",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "2.75 inches (70mm)"
+        ]
+      },
+      {
+        "name": "Cap Diameter",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "2 inches (53mm)"
+        ]
+      },
+      {
+        "name": "Weight",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "2 oz (56.75g)"
+        ]
+      },
+      {
+        "name": "Height",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "6.5 in (16.5cm)"
+        ]
+      },
+      {
+        "name": "Filter Color",
+        "taxonomy": "pa_filter-color",
+        "usedForVariations": false,
+        "values": [
+          "White"
+        ]
+      }
+    ],
+    "imageUrl": "https://nalgene.com/wp-content/uploads/2020/04/16oz-WM-HDPE-Front-No-USA.jpg",
+    "images": [
+      {
+        "url": "https://nalgene.com/wp-content/uploads/2020/04/16oz-WM-HDPE-Front-No-USA.jpg",
+        "alt": "16oz Wide Mouth Ultralite Nalgene bottle, white with a blue screw-on lid and attached loop, displayed on a white background."
+      },
+      {
+        "url": "https://nalgene.com/wp-content/uploads/2020/04/16oz-WM-HDPE-back.jpg",
+        "alt": "16oz Wide Mouth Ultralite Nalgene bottle with blue lid, features mL/oz markings, reusable, and lightweight HPDE construction."
+      },
+      {
+        "url": "https://nalgene.com/wp-content/uploads/2020/04/16oz-WM-HDPE-Lid.jpg",
+        "alt": "Close-up of a blue loop handle screw cap on a 16oz Wide Mouth Ultralite bottle, isolated on a white background."
+      }
+    ],
+    "averageRating": 5,
+    "reviewCount": 4,
+    "shortDescription": null,
+    "variationIds": [],
+    "variationCount": 0,
+    "variations": [],
+    "variationCoverage": "notApplicable",
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-08T13:48:55.200Z",
+    "sourceType": "storeApi",
+    "sourceUrl": "https://nalgene.com/wp-json/wc/store/v1/products?per_page=10&page=1&orderby=id&order=asc&_fields=id%2Cname%2Cslug%2Cparent%2Ctype%2Cpermalink%2Csku%2Con_sale%2Cprices%2Caverage_rating%2Creview_count%2Cimages%2Ccategories%2Ctags%2Cbrands%2Cattributes%2Cvariations%2Cis_purchasable%2Cis_in_stock%2Cis_on_backorder%2Clow_stock_remaining%2Cstock_availability%2Cis_password_protected",
+    "observedAt": "2026-12-08T13:51:35.448Z",
+    "marketContext": "anonymous-default",
+    "fieldWarnings": [],
+    "runId": "iHS8B8D4gzJNNu3Cp"
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "stableId": "wc:9b93a1847ceb1a58:949",
+    "storeUrl": "https://nalgene.com",
+    "storeKey": "nalgene.com",
+    "productId": "949",
+    "slug": "48oz-wide-mouth-ultralite-bottle",
+    "name": "48oz Wide Mouth Ultralite Bottle",
+    "productUrl": "https://nalgene.com/product/48oz-wide-mouth-ultralite-bottle/",
+    "sku": "2179-0048",
+    "productType": "simple",
+    "currency": "USD",
+    "currencyMinorUnit": 2,
+    "priceMinor": "1399",
+    "regularPriceMinor": "1399",
+    "salePriceMinor": null,
+    "price": "13.99",
+    "regularPrice": "13.99",
+    "salePrice": null,
+    "priceMin": "13.99",
+    "priceMax": "13.99",
+    "onSale": false,
+    "discountPercent": null,
+    "isInStock": false,
+    "isOnBackorder": false,
+    "isPurchasable": true,
+    "stockStatus": "outofstock",
+    "lowStockRemaining": null,
+    "categories": [
+      {
+        "id": "25",
+        "name": "Water Bottles",
+        "slug": "bottles"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [
+      {
+        "name": "Bottle Color",
+        "taxonomy": "pa_color",
+        "usedForVariations": true,
+        "values": [
+          "White"
+        ]
+      },
+      {
+        "name": "Bottle Volume",
+        "taxonomy": "pa_size",
+        "usedForVariations": false,
+        "values": [
+          "48oz"
+        ]
+      },
+      {
+        "name": "Lid Type",
+        "taxonomy": "pa_lid_type",
+        "usedForVariations": false,
+        "values": [
+          "Wide Mouth"
+        ]
+      },
+      {
+        "name": "Diameter",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "3.5 inches (89mm)"
+        ]
+      },
+      {
+        "name": "Cap Diameter",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "2.5 inches (63mm)"
+        ]
+      },
+      {
+        "name": "Weight",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "4.75 oz (134.75g)"
+        ]
+      },
+      {
+        "name": "Height",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "11.25 in (28.5cm)"
+        ]
+      },
+      {
+        "name": "Filter Color",
+        "taxonomy": "pa_filter-color",
+        "usedForVariations": false,
+        "values": [
+          "White"
+        ]
+      }
+    ],
+    "imageUrl": "https://nalgene.com/wp-content/uploads/2020/04/48oz-Silo-HDPE-front-No-USA.jpg",
+    "images": [
+      {
+        "url": "https://nalgene.com/wp-content/uploads/2020/04/48oz-Silo-HDPE-front-No-USA.jpg",
+        "alt": "A 48oz Wide Mouth Ultralite HPDE Nalgene Bottle, white with a blue screw-on lid and logo, stands upright on a white background."
+      },
+      {
+        "url": "https://nalgene.com/wp-content/uploads/2020/04/48oz-Silo-HDPE-back.jpg",
+        "alt": "48oz Wide Mouth Ultralite Bottle: White water bottle with a blue lid and measurement markings in milliliters and ounces on the side."
+      },
+      {
+        "url": "https://nalgene.com/wp-content/uploads/2020/04/32oz-WM-HDPE-Lid.jpg",
+        "alt": "Close-up of the blue screw-on lid with loop handle on a 48oz Wide Mouth Ultralite Bottle, attached to the white bottle."
+      }
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 6,
+    "shortDescription": null,
+    "variationIds": [],
+    "variationCount": 0,
+    "variations": [],
+    "variationCoverage": "notApplicable",
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-08T13:48:55.200Z",
+    "sourceType": "storeApi",
+    "sourceUrl": "https://nalgene.com/wp-json/wc/store/v1/products?per_page=10&page=1&orderby=id&order=asc&_fields=id%2Cname%2Cslug%2Cparent%2Ctype%2Cpermalink%2Csku%2Con_sale%2Cprices%2Caverage_rating%2Creview_count%2Cimages%2Ccategories%2Ctags%2Cbrands%2Cattributes%2Cvariations%2Cis_purchasable%2Cis_in_stock%2Cis_on_backorder%2Clow_stock_remaining%2Cstock_availability%2Cis_password_protected",
+    "observedAt": "2026-12-08T13:51:35.448Z",
+    "marketContext": "anonymous-default",
+    "fieldWarnings": [],
+    "runId": "iHS8B8D4gzJNNu3Cp"
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "stableId": "wc:b4fc41f5af642aba:951",
+    "storeUrl": "https://nalgene.com",
+    "storeKey": "nalgene.com",
+    "productId": "951",
+    "slug": "multidrink-cap-with-straw",
+    "name": "MultiDrink Cap with Straw",
+    "productUrl": "https://nalgene.com/product/multidrink-cap-with-straw/",
+    "sku": "2180-0009",
+    "productType": "simple",
+    "currency": "USD",
+    "currencyMinorUnit": 2,
+    "priceMinor": "660",
+    "regularPriceMinor": "660",
+    "salePriceMinor": null,
+    "price": "6.60",
+    "regularPrice": "6.60",
+    "salePrice": null,
+    "priceMin": "6.60",
+    "priceMax": "6.60",
+    "onSale": false,
+    "discountPercent": null,
+    "isInStock": false,
+    "isOnBackorder": false,
+    "isPurchasable": true,
+    "stockStatus": "outofstock",
+    "lowStockRemaining": null,
+    "categories": [
+      {
+        "id": "73",
+        "name": "Accessories",
+        "slug": "accessories"
+      },
+      {
+        "id": "274",
+        "name": "Caps",
+        "slug": "caps"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [
+      {
+        "name": "Weight",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "1.6 oz (45.25g)"
+        ]
+      },
+      {
+        "name": "Lid Type",
+        "taxonomy": "pa_lid_type",
+        "usedForVariations": false,
+        "values": [
+          "Straw"
+        ]
+      },
+      {
+        "name": "Cap Diameter",
+        "taxonomy": "pa_cap-diameter",
+        "usedForVariations": false,
+        "values": [
+          "2.5 inches (63mm)"
+        ]
+      },
+      {
+        "name": "Filter Color",
+        "taxonomy": "pa_filter-color",
+        "usedForVariations": false,
+        "values": [
+          "Gray"
+        ]
+      },
+      {
+        "name": "Fits",
+        "taxonomy": "pa_cap_fit",
+        "usedForVariations": false,
+        "values": [
+          "32 oz Wide Mouth",
+          "48 oz Wide Mouth",
+          "ATB",
+          "GnG",
+          "OTF",
+          "OTG"
+        ]
+      },
+      {
+        "name": "Cap Material",
+        "taxonomy": "pa_cap-material",
+        "usedForVariations": false,
+        "values": [
+          "PP",
+          "Silicone",
+          "Thermo Plastic Elastomer (TPE)"
+        ]
+      }
+    ],
+    "imageUrl": "https://nalgene.com/wp-content/uploads/2020/04/2180-0009-2.jpg",
+    "images": [
+      {
+        "url": "https://nalgene.com/wp-content/uploads/2020/04/2180-0009-2.jpg",
+        "alt": "MultiDrink Cap with Straw—gray Nalgene lid featuring a built-in straw, screw cap, and black carrying loop, shown from the side."
+      }
+    ],
+    "averageRating": 2.67,
+    "reviewCount": 42,
+    "shortDescription": null,
+    "variationIds": [],
+    "variationCount": 0,
+    "variations": [],
+    "variationCoverage": "notApplicable",
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-08T13:48:55.200Z",
+    "sourceType": "storeApi",
+    "sourceUrl": "https://nalgene.com/wp-json/wc/store/v1/products?per_page=10&page=1&orderby=id&order=asc&_fields=id%2Cname%2Cslug%2Cparent%2Ctype%2Cpermalink%2Csku%2Con_sale%2Cprices%2Caverage_rating%2Creview_count%2Cimages%2Ccategories%2Ctags%2Cbrands%2Cattributes%2Cvariations%2Cis_purchasable%2Cis_in_stock%2Cis_on_backorder%2Clow_stock_remaining%2Cstock_availability%2Cis_password_protected",
+    "observedAt": "2026-12-08T13:51:35.448Z",
+    "marketContext": "anonymous-default",
+    "fieldWarnings": [],
+    "runId": "iHS8B8D4gzJNNu3Cp"
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "stableId": "wc:a79fb5a9ce497a79:953",
+    "storeUrl": "https://nalgene.com",
+    "storeKey": "nalgene.com",
+    "productId": "953",
+    "slug": "grip-n-gulp-valve-2-pk",
+    "name": "Grip-N-Gulp Valve – 2 pk",
+    "productUrl": "https://nalgene.com/product/grip-n-gulp-valve-2-pk/",
+    "sku": "2182-1063",
+    "productType": "simple",
+    "currency": "USD",
+    "currencyMinorUnit": 2,
+    "priceMinor": "299",
+    "regularPriceMinor": "299",
+    "salePriceMinor": null,
+    "price": "2.99",
+    "regularPrice": "2.99",
+    "salePrice": null,
+    "priceMin": "2.99",
+    "priceMax": "2.99",
+    "onSale": false,
+    "discountPercent": null,
+    "isInStock": false,
+    "isOnBackorder": false,
+    "isPurchasable": true,
+    "stockStatus": "outofstock",
+    "lowStockRemaining": null,
+    "categories": [
+      {
+        "id": "73",
+        "name": "Accessories",
+        "slug": "accessories"
+      },
+      {
+        "id": "274",
+        "name": "Caps",
+        "slug": "caps"
+      },
+      {
+        "id": "17",
+        "name": "Kids Water Bottles",
+        "slug": "kids"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [
+      {
+        "name": "Weight",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "1.6 oz (45.25g)"
+        ]
+      }
+    ],
+    "imageUrl": "https://nalgene.com/wp-content/uploads/2020/04/2182-1063.jpg",
+    "images": [
+      {
+        "url": "https://nalgene.com/wp-content/uploads/2020/04/2182-1063.jpg",
+        "alt": "Grip-N-Gulp Valve - 2 pk product shown on a white background."
+      }
+    ],
+    "averageRating": 5,
+    "reviewCount": 1,
+    "shortDescription": null,
+    "variationIds": [],
+    "variationCount": 0,
+    "variations": [],
+    "variationCoverage": "notApplicable",
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-08T13:48:55.200Z",
+    "sourceType": "storeApi",
+    "sourceUrl": "https://nalgene.com/wp-json/wc/store/v1/products?per_page=10&page=1&orderby=id&order=asc&_fields=id%2Cname%2Cslug%2Cparent%2Ctype%2Cpermalink%2Csku%2Con_sale%2Cprices%2Caverage_rating%2Creview_count%2Cimages%2Ccategories%2Ctags%2Cbrands%2Cattributes%2Cvariations%2Cis_purchasable%2Cis_in_stock%2Cis_on_backorder%2Clow_stock_remaining%2Cstock_availability%2Cis_password_protected",
+    "observedAt": "2026-12-08T13:51:35.448Z",
+    "marketContext": "anonymous-default",
+    "fieldWarnings": [],
+    "runId": "iHS8B8D4gzJNNu3Cp"
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "stableId": "wc:b808d707d1e1cf44:957",
+    "storeUrl": "https://nalgene.com",
+    "storeKey": "nalgene.com",
+    "productId": "957",
+    "slug": "32oz-sleeve-insulated-gray",
+    "name": "32oz Insulated Sleeve",
+    "productUrl": "https://nalgene.com/product/32oz-sleeve-insulated-gray/",
+    "sku": "Z0118",
+    "productType": "variable",
+    "currency": "USD",
+    "currencyMinorUnit": 2,
+    "priceMinor": "1999",
+    "regularPriceMinor": "1999",
+    "salePriceMinor": null,
+    "price": "19.99",
+    "regularPrice": "19.99",
+    "salePrice": null,
+    "priceMin": "19.99",
+    "priceMax": "19.99",
+    "onSale": false,
+    "discountPercent": null,
+    "isInStock": false,
+    "isOnBackorder": false,
+    "isPurchasable": true,
+    "stockStatus": "outofstock",
+    "lowStockRemaining": null,
+    "categories": [
+      {
+        "id": "73",
+        "name": "Accessories",
+        "slug": "accessories"
+      },
+      {
+        "id": "275",
+        "name": "Sleeves",
+        "slug": "sleeves"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [
+      {
+        "name": "Bottle Color",
+        "taxonomy": "pa_color",
+        "usedForVariations": true,
+        "values": [
+          "Blue",
+          "Gray",
+          "Teal"
+        ]
+      },
+      {
+        "name": "Weight",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "4.8 oz (136g)"
+        ]
+      },
+      {
+        "name": "Filter Color",
+        "taxonomy": "pa_filter-color",
+        "usedForVariations": false,
+        "values": [
+          "Blue",
+          "Gray",
+          "Green"
+        ]
+      },
+      {
+        "name": "Country of Origin",
+        "taxonomy": "pa_country-of-origin",
+        "usedForVariations": false,
+        "values": [
+          "China"
+        ]
+      }
+    ],
+    "imageUrl": "https://nalgene.com/wp-content/uploads/2020/04/32oz-insulated-BLUE_SleeveOpenFront.jpg",
+    "images": [
+      {
+        "url": "https://nalgene.com/wp-content/uploads/2020/04/32oz-insulated-BLUE_SleeveOpenFront.jpg",
+        "alt": "A 32oz Insulated Sleeve in blue, partially unzipped at the top, holds a clear water bottle."
+      }
+    ],
+    "averageRating": 4.38,
+    "reviewCount": 8,
+    "shortDescription": null,
+    "variationIds": [
+      "653126"
+    ],
+    "variationCount": 1,
+    "variations": [
+      {
+        "variationId": "653126",
+        "name": "Bottle Color: Blue",
+        "attributes": [
+          {
+            "name": "Bottle Color",
+            "value": "blue"
+          }
+        ],
+        "sku": "2355-0021",
+        "url": "https://nalgene.com/product/32oz-sleeve-insulated-gray/?attribute_pa_color=blue",
+        "price": "19.99",
+        "regularPrice": "19.99",
+        "salePrice": null,
+        "priceMinor": "1999",
+        "onSale": false,
+        "isInStock": false,
+        "isOnBackorder": false,
+        "isPurchasable": true,
+        "stockStatus": "outofstock",
+        "lowStockRemaining": null,
+        "imageUrl": "https://nalgene.com/wp-content/uploads/2020/04/32oz-insulated-BLUE_SleeveOpenFront.jpg",
+        "warnings": []
+      }
+    ],
+    "variationCoverage": "complete",
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-08T13:48:55.200Z",
+    "sourceType": "storeApi",
+    "sourceUrl": "https://nalgene.com/wp-json/wc/store/v1/products?per_page=10&page=1&orderby=id&order=asc&_fields=id%2Cname%2Cslug%2Cparent%2Ctype%2Cpermalink%2Csku%2Con_sale%2Cprices%2Caverage_rating%2Creview_count%2Cimages%2Ccategories%2Ctags%2Cbrands%2Cattributes%2Cvariations%2Cis_purchasable%2Cis_in_stock%2Cis_on_backorder%2Clow_stock_remaining%2Cstock_availability%2Cis_password_protected",
+    "observedAt": "2026-12-08T13:51:35.448Z",
+    "marketContext": "anonymous-default",
+    "fieldWarnings": [],
+    "runId": "iHS8B8D4gzJNNu3Cp"
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "stableId": "wc:42f795db2203ee1e:959",
+    "storeUrl": "https://nalgene.com",
+    "storeKey": "nalgene.com",
+    "productId": "959",
+    "slug": "24oz-sleeve-gray",
+    "name": "24oz Neoprene Sleeve",
+    "productUrl": "https://nalgene.com/product/24oz-sleeve-gray/",
+    "sku": "Z0119",
+    "productType": "variable",
+    "currency": "USD",
+    "currencyMinorUnit": 2,
+    "priceMinor": "1399",
+    "regularPriceMinor": "1399",
+    "salePriceMinor": null,
+    "price": "13.99",
+    "regularPrice": "13.99",
+    "salePrice": null,
+    "priceMin": "13.99",
+    "priceMax": "13.99",
+    "onSale": false,
+    "discountPercent": null,
+    "isInStock": true,
+    "isOnBackorder": false,
+    "isPurchasable": true,
+    "stockStatus": "instock",
+    "lowStockRemaining": null,
+    "categories": [
+      {
+        "id": "73",
+        "name": "Accessories",
+        "slug": "accessories"
+      },
+      {
+        "id": "275",
+        "name": "Sleeves",
+        "slug": "sleeves"
+      },
+      {
+        "id": "353",
+        "name": "Today's Sales",
+        "slug": "sales"
+      }
+    ],
+    "tags": [
+      {
+        "id": "682",
+        "name": "Sale",
+        "slug": "sale"
+      }
+    ],
+    "brands": [],
+    "attributes": [
+      {
+        "name": "Bottle Color",
+        "taxonomy": "pa_color",
+        "usedForVariations": true,
+        "values": [
+          "Cerulean",
+          "Electric Magenta",
+          "Gray"
+        ]
+      },
+      {
+        "name": "Weight",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "4.8 oz (136g)"
+        ]
+      },
+      {
+        "name": "Filter Color",
+        "taxonomy": "pa_filter-color",
+        "usedForVariations": false,
+        "values": [
+          "Blue",
+          "Gray",
+          "Pink"
+        ]
+      }
+    ],
+    "imageUrl": "https://nalgene.com/wp-content/uploads/2022/10/24oz-neoprene-RED_Front.jpg",
+    "images": [
+      {
+        "url": "https://nalgene.com/wp-content/uploads/2022/10/24oz-neoprene-RED_Front.jpg",
+        "alt": "Red 24oz Neoprene Sleeve with a black cap and handle, blue logo, and red drawstring."
+      }
+    ],
+    "averageRating": 4,
+    "reviewCount": 1,
+    "shortDescription": null,
+    "variationIds": [
+      "653154",
+      "653147"
+    ],
+    "variationCount": 2,
+    "variations": [
+      {
+        "variationId": "653154",
+        "name": "Bottle Color: Cerulean",
+        "attributes": [
+          {
+            "name": "Bottle Color",
+            "value": "cerulean"
+          }
+        ],
+        "sku": "2355-0023",
+        "url": "https://nalgene.com/product/24oz-sleeve-gray/?attribute_pa_color=cerulean",
+        "price": "13.99",
+        "regularPrice": "13.99",
+        "salePrice": null,
+        "priceMinor": "1399",
+        "onSale": false,
+        "isInStock": false,
+        "isOnBackorder": false,
+        "isPurchasable": true,
+        "stockStatus": "outofstock",
+        "lowStockRemaining": null,
+        "imageUrl": "https://nalgene.com/wp-content/uploads/2022/10/24oz-neoprene-TEAL_Front.png",
+        "warnings": []
+      },
+      {
+        "variationId": "653147",
+        "name": "Bottle Color: Electric Magenta",
+        "attributes": [
+          {
+            "name": "Bottle Color",
+            "value": "electric-magenta"
+          }
+        ],
+        "sku": "2355-0020",
+        "url": "https://nalgene.com/product/24oz-sleeve-gray/?attribute_pa_color=electric-magenta",
+        "price": "13.99",
+        "regularPrice": "13.99",
+        "salePrice": null,
+        "priceMinor": "1399",
+        "onSale": false,
+        "isInStock": false,
+        "isOnBackorder": false,
+        "isPurchasable": true,
+        "stockStatus": "outofstock",
+        "lowStockRemaining": null,
+        "imageUrl": "https://nalgene.com/wp-content/uploads/2022/10/24oz-neoprene-RED_Front.jpg",
+        "warnings": []
+      }
+    ],
+    "variationCoverage": "complete",
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-08T13:48:55.200Z",
+    "sourceType": "storeApi",
+    "sourceUrl": "https://nalgene.com/wp-json/wc/store/v1/products?per_page=10&page=1&orderby=id&order=asc&_fields=id%2Cname%2Cslug%2Cparent%2Ctype%2Cpermalink%2Csku%2Con_sale%2Cprices%2Caverage_rating%2Creview_count%2Cimages%2Ccategories%2Ctags%2Cbrands%2Cattributes%2Cvariations%2Cis_purchasable%2Cis_in_stock%2Cis_on_backorder%2Clow_stock_remaining%2Cstock_availability%2Cis_password_protected",
+    "observedAt": "2026-12-08T13:51:35.448Z",
+    "marketContext": "anonymous-default",
+    "fieldWarnings": [],
+    "runId": "iHS8B8D4gzJNNu3Cp"
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "stableId": "wc:3c8493913d8a64f6:961",
+    "storeUrl": "https://nalgene.com",
+    "storeKey": "nalgene.com",
+    "productId": "961",
+    "slug": "32oz-nalgene-cantene",
+    "name": "32oz Nalgene Cantene",
+    "productUrl": "https://nalgene.com/product/32oz-nalgene-cantene/",
+    "sku": "2575-0032",
+    "productType": "simple",
+    "currency": "USD",
+    "currencyMinorUnit": 2,
+    "priceMinor": "1785",
+    "regularPriceMinor": "1785",
+    "salePriceMinor": null,
+    "price": "17.85",
+    "regularPrice": "17.85",
+    "salePrice": null,
+    "priceMin": "17.85",
+    "priceMax": "17.85",
+    "onSale": false,
+    "discountPercent": null,
+    "isInStock": true,
+    "isOnBackorder": false,
+    "isPurchasable": true,
+    "stockStatus": "instock",
+    "lowStockRemaining": null,
+    "categories": [
+      {
+        "id": "18",
+        "name": "Outdoors",
+        "slug": "outdoors"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [
+      {
+        "name": "Bottle Color",
+        "taxonomy": "pa_color",
+        "usedForVariations": true,
+        "values": [
+          "Clear"
+        ]
+      },
+      {
+        "name": "Bottle Volume",
+        "taxonomy": "pa_size",
+        "usedForVariations": false,
+        "values": [
+          "32oz"
+        ]
+      },
+      {
+        "name": "Diameter",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "6 inches (152mm)"
+        ]
+      },
+      {
+        "name": "Cap Diameter",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "2.5 inches (63mm)"
+        ]
+      },
+      {
+        "name": "Weight",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "2.125 oz (60.25g)"
+        ]
+      },
+      {
+        "name": "Height",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "11 in (28cm)"
+        ]
+      },
+      {
+        "name": "Filter Color",
+        "taxonomy": "pa_filter-color",
+        "usedForVariations": false,
+        "values": [
+          "Clear"
+        ]
+      }
+    ],
+    "imageUrl": "https://nalgene.com/wp-content/uploads/2020/04/2575-0032.jpg",
+    "images": [
+      {
+        "url": "https://nalgene.com/wp-content/uploads/2020/04/2575-0032.jpg",
+        "alt": "The 32oz Nalgene Cantene is a clear, flexible water canteen with a blue cap and 32 oz measurement marking."
+      }
+    ],
+    "averageRating": 4,
+    "reviewCount": 2,
+    "shortDescription": null,
+    "variationIds": [],
+    "variationCount": 0,
+    "variations": [],
+    "variationCoverage": "notApplicable",
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-08T13:48:55.200Z",
+    "sourceType": "storeApi",
+    "sourceUrl": "https://nalgene.com/wp-json/wc/store/v1/products?per_page=10&page=1&orderby=id&order=asc&_fields=id%2Cname%2Cslug%2Cparent%2Ctype%2Cpermalink%2Csku%2Con_sale%2Cprices%2Caverage_rating%2Creview_count%2Cimages%2Ccategories%2Ctags%2Cbrands%2Cattributes%2Cvariations%2Cis_purchasable%2Cis_in_stock%2Cis_on_backorder%2Clow_stock_remaining%2Cstock_availability%2Cis_password_protected",
+    "observedAt": "2026-12-08T13:51:35.448Z",
+    "marketContext": "anonymous-default",
+    "fieldWarnings": [],
+    "runId": "iHS8B8D4gzJNNu3Cp"
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "stableId": "wc:0a9691e7fa41acfa:963",
+    "storeUrl": "https://nalgene.com",
+    "storeKey": "nalgene.com",
+    "productId": "963",
+    "slug": "48oz-nalgene-cantene",
+    "name": "48oz Nalgene Cantene",
+    "productUrl": "https://nalgene.com/product/48oz-nalgene-cantene/",
+    "sku": "2575-0048",
+    "productType": "simple",
+    "currency": "USD",
+    "currencyMinorUnit": 2,
+    "priceMinor": "1932",
+    "regularPriceMinor": "1932",
+    "salePriceMinor": null,
+    "price": "19.32",
+    "regularPrice": "19.32",
+    "salePrice": null,
+    "priceMin": "19.32",
+    "priceMax": "19.32",
+    "onSale": false,
+    "discountPercent": null,
+    "isInStock": false,
+    "isOnBackorder": false,
+    "isPurchasable": true,
+    "stockStatus": "outofstock",
+    "lowStockRemaining": null,
+    "categories": [
+      {
+        "id": "18",
+        "name": "Outdoors",
+        "slug": "outdoors"
+      }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [
+      {
+        "name": "Bottle Color",
+        "taxonomy": "pa_color",
+        "usedForVariations": true,
+        "values": [
+          "Clear"
+        ]
+      },
+      {
+        "name": "Bottle Volume",
+        "taxonomy": "pa_size",
+        "usedForVariations": false,
+        "values": [
+          "48oz"
+        ]
+      },
+      {
+        "name": "Diameter",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "6.5 inches (165mm)"
+        ]
+      },
+      {
+        "name": "Cap Diameter",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "2.5 inches (63mm)"
+        ]
+      },
+      {
+        "name": "Weight",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "2.25 oz (63.75g)"
+        ]
+      },
+      {
+        "name": "Height",
+        "taxonomy": null,
+        "usedForVariations": false,
+        "values": [
+          "13 in (33cm)"
+        ]
+      },
+      {
+        "name": "Filter Color",
+        "taxonomy": "pa_filter-color",
+        "usedForVariations": false,
+        "values": [
+          "Clear"
+        ]
+      }
+    ],
+    "imageUrl": "https://nalgene.com/wp-content/uploads/2020/04/2575-0048.jpg",
+    "images": [
+      {
+        "url": "https://nalgene.com/wp-content/uploads/2020/04/2575-0048.jpg",
+        "alt": "A 48oz Nalgene Cantene, clear and flexible with a blue cap and handle, stands upright on a white background."
+      }
+    ],
+    "averageRating": null,
+    "reviewCount": 0,
+    "shortDescription": null,
+    "variationIds": [],
+    "variationCount": 0,
+    "variations": [],
+    "variationCoverage": "notApplicable",
+    "changeStatus": "unchanged",
+    "changeTypes": [],
+    "changes": [],
+    "previousObservedAt": "2026-12-08T13:48:55.200Z",
+    "sourceType": "storeApi",
+    "sourceUrl": "https://nalgene.com/wp-json/wc/store/v1/products?per_page=10&page=1&orderby=id&order=asc&_fields=id%2Cname%2Cslug%2Cparent%2Ctype%2Cpermalink%2Csku%2Con_sale%2Cprices%2Caverage_rating%2Creview_count%2Cimages%2Ccategories%2Ctags%2Cbrands%2Cattributes%2Cvariations%2Cis_purchasable%2Cis_in_stock%2Cis_on_backorder%2Clow_stock_remaining%2Cstock_availability%2Cis_password_protected",
+    "observedAt": "2026-12-08T13:51:35.448Z",
+    "marketContext": "anonymous-default",
+    "fieldWarnings": [],
+    "runId": "iHS8B8D4gzJNNu3Cp"
+  }
+]
